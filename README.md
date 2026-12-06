@@ -1,31 +1,113 @@
-<h1 align="center">Hi 👋, I'm Simon Kipkurui</h1>
-<h3 align="center">GIS & Remote Sensing developer| Machine Learning for Earth Observation | Species Distribution Modelling Enthusiast</h3>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c7744&height=200&section=header&text=Simon%20Kipkurui&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=GIS%20%E2%80%A2%20Remote%20Sensing%20%E2%80%A2%20Hydrology%20%E2%80%A2%20ML%20for%20Conservation&descAlignY=58&descSize=17&animation=fadeIn" />
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=simonkipkurui&label=Profile%20views&color=0e75b6&style=flat" alt="simonkipkurui" /> </p>
-
-- 🔭 I’m currently working on **Machine learning for conservation**
-
-- 🌱 I’m currently learning **DuckDB,Rust**
-
-- 👯 I’m looking to collaborate on **Gis,Remote sensing, Machine learning**
-
-- 📝 I regularly write articles on [https://medium.com/@simonkarani491](https://medium.com/@simonkarani491)
-
-- 💬 Ask me about **Geographic information system, Machine learning and remote sensing**
-
-- 📫 How to reach me **simonkipkurui759@gmail.com**
-
-- ⚡ Fun fact **🛰️ Sometimes I look at satellite images like they’re pieces of art.**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/simon_kbii" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="simon_kbii" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/simonkipkurui/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/simonkipkurui/" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://github.com/Simonkipkurui">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=2C7744&center=true&vCenter=true&width=640&lines=%F0%9F%9B%B0%EF%B8%8F+Turning+satellite+pixels+into+decisions;%F0%9F%8C%8A+Modelling+rivers%2C+floods+%26+watersheds;%F0%9F%A6%81+Mapping+where+species+can+thrive;%F0%9F%97%BA%EF%B8%8F+Building+4D+land+administration+systems" alt="Typing SVG" />
+  </a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://d3js.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/d3js/d3js-original.svg" alt="d3js" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://www.rust-lang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-plain.svg" alt="rust" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+<p align="center">
+  <img src="https://img.shields.io/badge/📍-Nyeri%2C%20Kenya-2c7744?style=flat-square" />
+  <img src="https://img.shields.io/badge/💼-Open%20to%20freelance-0e75b6?style=flat-square" />
+  <img src="https://komarev.com/ghpvc/?username=simonkipkurui&label=Profile%20views&color=2c7744&style=flat-square" />
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=simonkipkurui&show_icons=true&locale=en&layout=compact" alt="simonkipkurui" /></p>
+<p align="center">
+  <a href="mailto:simonkipkurui759@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/simonkipkurui/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://twitter.com/simon_kbii"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
+  <a href="https://medium.com/@simonkarani491"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" /></a>
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=simonkipkurui&show_icons=true&locale=en" alt="simonkipkurui" /></p>
+---
+
+## 🌍 About me
+
+I'm a **GIS & Remote Sensing professional, postgraduate researcher and freelance consultant** who turns geospatial data into actionable insight.
+
+- 🛰️ **Earth Observation + ML** — Sentinel composites, land-cover classification, change detection
+- 🌊 **Hydrological modelling** — HEC-RAS, HEC-HMS, SWAT / QSWAT, coupled SWAT + MODFLOW
+- 🦒 **Species Distribution Modelling** — biomod2 ensembles (RF, GBM, XGBoost) for conservation
+- 🗺️ **Land administration** — 4D cadastral data models with PostGIS + FastAPI
+- 🌱 Currently learning **DuckDB** and **Rust**
+- ⚡ Fun fact: I look at satellite images like they're pieces of art
+
+---
+
+## 🚀 Featured projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| 🗺️ [**Nyeri 4D Land Administration**](https://github.com/Simonkipkurui/nyeri-4d-land-administration) | Full-stack 4D cadastral web app: parcel lineage, RTK observations, Sentinel change candidates, Random Forest land-cover proxy, role-based review | Python · FastAPI · PostGIS · Neon · Render |
+| 🤖 [**AI SDM Demo App**](https://github.com/Simonkipkurui/ai-sdm-demo-app) | Species distribution modelling app powered by live GBIF occurrence data | Python |
+| 🌵 [**Aloe Ensemble Modelling**](https://github.com/Simonkipkurui/Aloe-species-Ensembled-Modelling) | Ensemble SDM combining Random Forest, GBM and XGBoost in biomod2 | R · biomod2 |
+| 🌸 [**Ipomoea Distribution (Kenya ASALs)**](https://github.com/Simonkipkurui/Ipomea-distribution-modelling) | Habitat suitability across Kenya's arid & semi-arid lands for conservation and climate resilience | R · biomod2 |
+| 🦁 [**Lion Habitat Modelling**](https://github.com/Simonkipkurui/Lion-Habitat-modelling) | Mapping the most suitable habitat for lions | R |
+| 🪲 [**Beetle Distribution Modelling**](https://github.com/Simonkipkurui/Beetle-distribution-modelling) | Distribution modelling of beetle species | Jupyter · Python |
+| 🏔️ [**SRTM 90m DEM**](https://github.com/Simonkipkurui/SRTM-90M-DEM) | Terrain processing and analysis from SRTM elevation data | R |
+| 🏆 [**Zindi Competitions**](https://github.com/Simonkipkurui/Zindi-competition-) | My solutions to machine-learning challenges on Zindi Africa | Jupyter · Python |
+
+---
+
+## 🛠️ Toolbox
+
+**GIS & Earth Observation**
+
+<p>
+  <img src="https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white" />
+  <img src="https://img.shields.io/badge/ArcGIS-2C7AC3?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Civil%203D-0696D7?style=for-the-badge&logo=autodesk&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostGIS-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Sentinel-003247?style=for-the-badge&logoColor=white" />
+</p>
+
+**Hydrology**
+
+<p>
+  <img src="https://img.shields.io/badge/HEC--RAS-1F4E79?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/HEC--HMS-2E75B6?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SWAT%20%2F%20QSWAT-3C8DBC?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/MODFLOW-00A3A3?style=for-the-badge" />
+</p>
+
+**Code, ML & Data**
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
+  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black" />
+  <img src="https://img.shields.io/badge/D3.js-F9A03C?style=for-the-badge&logo=d3dotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+</p>
+
+---
+
+## 📊 GitHub stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=simonkipkurui&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=simonkipkurui&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=simonkipkurui&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 🤝 Work with me
+
+Need a **flood model, watershed study, habitat suitability map, land-cover classification or a custom GIS web app?**
+I take on freelance and research-support projects — 📫 **[simonkipkurui759@gmail.com](mailto:simonkipkurui759@gmail.com)**
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c7744,50:203a43,100:0f2027&height=110&section=footer" />
